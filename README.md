@@ -1,4 +1,4 @@
-# QueryPilot-AI MCP-Powered Natural Language to SQL Agent
+# QueryPilot-AI: MCP-Powered Natural Language to SQL Agent
 
 An AI-powered Marketing and Sales Data Analyst that allows users to interact with a MySQL database using natural language.
 
